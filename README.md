@@ -102,7 +102,7 @@ Learn about provisioners, mechanisms for executing actions on resources during c
 
 Differentiate between remote-exec and local-exec provisioners. Explore how remote-exec provisions actions on remote servers, while local-exec performs tasks locally.
 
-#### Applying Provisioners at Creation and Destruction 
+#### Applying Provisioners at Creation and Destruction
 
 Discover when to use provisioners during resource creation or destruction. Configure provisioners within resource blocks to execute specific actions.
 
@@ -135,3 +135,5 @@ Gain an overview of HashiCorp Vault, a powerful tool for secret management and d
 #### Integrating Terraform with Vault for Secrets
 
 Learn how to integrate Terraform with Vault to manage sensitive data securely. Discover how Vault can be used to store and distribute secrets within configurations.
+
+my chance lock it
