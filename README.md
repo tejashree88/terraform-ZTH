@@ -128,6 +128,8 @@ Learn deeper into how workspaces streamline environment management. Comprehend t
 
 #### HashiCorp Vault Overview
 
+added new line
+
 Gain an overview of HashiCorp Vault, a powerful tool for secret management and data protection. Understand its significance in maintaining secure configurations.
 
 #### Integrating Terraform with Vault for Secrets
